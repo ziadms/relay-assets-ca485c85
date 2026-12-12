@@ -143,16 +143,15 @@
     }
   },
   "android": {
-    "version": "2.13",
-    "versionCode": 213004,
-    "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-android-3889107e4d8f/3889107e4d8f",
-    "sha256": "3889107e4d8f37cc007573ba44d846d8e52da06f2ab81924e3c0096f02933d49",
+    "version": "2.14",
+    "versionCode": 214004,
+    "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-android-74f978034ebc/74f978034ebc",
+    "sha256": "74f978034ebc1dce6c928f8fbe19b7f7c92418265260aa65c4def8306f4a9589",
     "size": 18274028,
     "notes": [
-      "الإصدار 2.13",
-      "مفتاح القفل بقى شغال من مكان واحد",
-      "شيل شاشات مش بتعمل حاجة",
-      "الشاشة بقت على قد الموبايل بدون سكرول"
+      "الإصدار 2.14",
+      "الشاشة بقت على قد الموبايل في كل المقاسات",
+      "الزرار بيكبر ويصغر مع الشاشة ومفيش تعارض"
     ]
   }
 }
