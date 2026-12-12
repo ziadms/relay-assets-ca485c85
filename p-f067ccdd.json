@@ -5,14 +5,13 @@
   "sha256": "a8055cf1cac0f4ec3297f033ef6c3a8adbf012d3d63109979524042ebe239075",
   "size": 23436130,
   "windows": {
-    "version": "1.5.6",
-    "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-bad13fa8cb92/8bde489642f0",
-    "sha256": "559858c5869b5f6df968c345dc5164252c64464f976c32bb43fa09e6c2e696db",
-    "size": 28932096,
+    "version": "1.5.7",
+    "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-bad13fa8cb92/d071ae2cc70e",
+    "sha256": "3c415f5550813879943121405735b10fcdc525172610bbd619d33f03463b5368",
+    "size": 28937216,
     "notes": [
-      "صلّحت سبب فشل التحديث نفسه: كان بيعمل مجلد اسمه aux وويندوز مابيسمحش بالاسم ده.",
-      "التحديث بقى بيتثبت لما تقفل البرنامج وتفتحه.",
-      "السجل بقى بيقول كل خطوة في التحديث."
+      "بطاقة السيرفر بقت بتفتح قايمة السيرفرات، واختيار تلقائي أول واحدة فيها.",
+      "قايمة السيرفرات بقت بتتحدث لوحدها من غير ما تنزّل نسخة جديدة."
     ],
     "files": [
       {
@@ -29,11 +28,11 @@
       }
     ],
     "gzip": {
-      "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-bad13fa8cb92/f25832bd9e04",
-      "size": 10848300,
-      "sha256": "691bf1c73cb11ed91ce8af3a8b2290a3614bb53cac954879573936f935911367",
-      "exeSha256": "559858c5869b5f6df968c345dc5164252c64464f976c32bb43fa09e6c2e696db",
-      "exeSize": 28932096
+      "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-bad13fa8cb92/886c79c5861d",
+      "size": 10849413,
+      "sha256": "1b48a1af0d6df6dd4766add41598a97cdf381a36bec24d53fde42d8e86a54314",
+      "exeSha256": "3c415f5550813879943121405735b10fcdc525172610bbd619d33f03463b5368",
+      "exeSize": 28937216
     }
   }
 }
