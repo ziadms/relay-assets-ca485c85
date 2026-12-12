@@ -30,7 +30,7 @@
     ],
     "gzip": {
       "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-bad13fa8cb92/f25832bd9e04",
-      "size": 10849279,
+      "size": 10848300,
       "sha256": "691bf1c73cb11ed91ce8af3a8b2290a3614bb53cac954879573936f935911367",
       "exeSha256": "559858c5869b5f6df968c345dc5164252c64464f976c32bb43fa09e6c2e696db",
       "exeSize": 28932096
