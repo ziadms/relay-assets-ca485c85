@@ -5,14 +5,13 @@
  "sha256": "a8055cf1cac0f4ec3297f033ef6c3a8adbf012d3d63109979524042ebe239075",
  "size": 23436130,
  "windows": {
-  "version": "1.6.10",
-  "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-ea7e565180d5/989069326527",
-  "sha256": "9890693265275f2b9f3225906b654f57d1f743f747bda4d5ed701e070e9951a8",
-  "size": 28992512,
+  "version": "1.6.11",
+  "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-e74374f2fd36/82d299a20b1a",
+  "sha256": "82d299a20b1a1086a40673a8dc4b24a551eac8f4fafeb54bd1b36f839581712b",
+  "size": 28993024,
   "notes": [
-   "القايمة بقت صف واحد عليه علامة صح بس، وكل صف بعلم واسم بلد، ومفيش صفوف فاضية.",
-   "الصندوق مش بيتمرر بالعرض.",
-   "نسخة تجريبية للاختبار على ويندوز: الملف مش جواه بيانات دخول، فالبرنامج بيمشي على العُقد المتاحة."
+   "زر «إعادة تشغيل» بيظهر بعد ما التحديث ينزل ويتأكد، وتدوس عليه عشان يتثبت ويرجع يشبك لو التونل كان شغال.",
+   "مفيش أي تغيير تاني في الشكل ولا في طريقة الاتصال."
   ],
   "files": [
    {
@@ -29,11 +28,11 @@
    }
   ],
   "gzip": {
-   "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-ea7e565180d5/b184f6684cee",
-   "size": 10874212,
-   "sha256": "b184f6684ceedf5cae278581535b437c23e927bf80c2d8abd7b244485496bd47",
-   "exeSha256": "9890693265275f2b9f3225906b654f57d1f743f747bda4d5ed701e070e9951a8",
-   "exeSize": 28992512
+   "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-e74374f2fd36/89e683f93654",
+   "size": 10874034,
+   "sha256": "89e683f93654ef58176df33f3a15b1e99366013d45f49367382b731f6dda2bcd",
+   "exeSha256": "82d299a20b1a1086a40673a8dc4b24a551eac8f4fafeb54bd1b36f839581712b",
+   "exeSize": 28993024
   }
  }
 }
