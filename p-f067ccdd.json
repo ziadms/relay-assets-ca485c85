@@ -5,13 +5,13 @@
  "sha256": "a8055cf1cac0f4ec3297f033ef6c3a8adbf012d3d63109979524042ebe239075",
  "size": 23436130,
  "windows": {
-  "version": "1.6.12",
-  "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-1802bc4930d4/d99cf6659b9b",
-  "sha256": "d99cf6659b9b60fc6fa39b15373e710e888a0ff0dc18e9c3da1fa4db06b17e0f",
-  "size": 28997632,
+  "version": "1.6.13",
+  "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-3401ae0c1007/14939edb4d05",
+  "sha256": "14939edb4d054fee3909b5db3fa41c38e9ffc168f55a4e5619305be0f2813fb6",
+  "size": 29004288,
   "notes": [
-   "تصليح السطر الإنجليزي في شاشة التحديث، وكل رسايل التحديث بقت عربي.",
-   "البرنامج بقى يفحص التحديث كل ٥ دقايق، وأول ما يلاقي جديد بيفتح الصندوق ويطلع إشعار ويندوز."
+   "القايمة بقت صف واحد لكل بلد بدل صف لكل نود، والبرنامج بيختار النود اللي بيشتغل جواها.",
+   "مفيش أي تغيير تاني في الشكل ولا في طريقة الاتصال."
   ],
   "files": [
    {
@@ -28,11 +28,11 @@
    }
   ],
   "gzip": {
-   "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-1802bc4930d4/8ade4bb2fbf5",
-   "size": 10876503,
-   "sha256": "8ade4bb2fbf5c289dde973d4f5f0b36b3e4c464e43d042bc0d1109842d1c2908",
-   "exeSha256": "d99cf6659b9b60fc6fa39b15373e710e888a0ff0dc18e9c3da1fa4db06b17e0f",
-   "exeSize": 28997632
+   "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-3401ae0c1007/b95305dc8376",
+   "size": 10876689,
+   "sha256": "b95305dc8376414f56981a843c6c7da9306e9749df0ce3c6e6993ba8301364fe",
+   "exeSha256": "14939edb4d054fee3909b5db3fa41c38e9ffc168f55a4e5619305be0f2813fb6",
+   "exeSize": 29004288
   }
  }
 }
