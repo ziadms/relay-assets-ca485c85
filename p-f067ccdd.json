@@ -5,15 +5,13 @@
  "sha256": "a8055cf1cac0f4ec3297f033ef6c3a8adbf012d3d63109979524042ebe239075",
  "size": 23436130,
  "windows": {
-  "version": "1.6.15",
-  "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-cdedcbcb4bb2/ef7b545c93d5",
-  "sha256": "ef7b545c93d565074e1946a9ba617d59a008766187ecb84966454845a84ef84c",
-  "size": 29046272,
+  "version": "1.6.16",
+  "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-cf17c4b673a2/e081c29b2ae6",
+  "sha256": "e081c29b2ae67bbd0f65689c96d17c0bb831fba62fb128c9149cde8652b44289",
+  "size": 29116928,
   "notes": [
-   "الإعدادات: التوصيل التلقائي مقفول من الأول، وتحته يفتح مع ويندوز، ويرجع يوصل لو الاتصال قطع.",
-   "الوصل بقى أسرع: بيجرب كده نود في نفس الوقت وبياخد أول واحد بيشتغل فعلاً.",
-   "الـ IP اللي بتخرج بيه بقى باين جنب الحالة مع علم البلد.",
-   "الأيقونة في شريط المهام: دبل كليك بيوصل ويفصل، والعداد بيبان في التلميح."
+   "أيقونة البرنامج جنب الساعة بقت بتوريك الحالة من لونها: خضراء لما متوصل، زرقاء وهو بيوصل، رمادي لما مقفول.",
+   "مفيش أي حاجة تانية اتغيرت في النسخة دي."
   ],
   "files": [
    {
@@ -30,11 +28,11 @@
    }
   ],
   "gzip": {
-   "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-cdedcbcb4bb2/002f28cb1d30",
-   "size": 10891844,
-   "sha256": "002f28cb1d30e797ec6afd9883afc0a6fa66873bf637bc6fc1d5051b73d0ea77",
-   "exeSha256": "ef7b545c93d565074e1946a9ba617d59a008766187ecb84966454845a84ef84c",
-   "exeSize": 29046272
+   "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-cf17c4b673a2/2ab94ca75d02",
+   "size": 10962911,
+   "sha256": "2ab94ca75d02fc3dc94baf68d87cab25b8e75121b7edca51248c5993db46e7c5",
+   "exeSha256": "e081c29b2ae67bbd0f65689c96d17c0bb831fba62fb128c9149cde8652b44289",
+   "exeSize": 29116928
   }
  }
 }
