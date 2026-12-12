@@ -122,14 +122,15 @@
   }
  },
  "android": {
-  "version": "2.1",
-  "versionCode": 201004,
-  "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-android-91f3017640c0/91f3017640c0",
-  "sha256": "91f3017640c0e1b3ea3a8b32b3fd40914024d7a5741d0f6cb47113494c82c955",
-  "size": 16542527,
+  "version": "2.2",
+  "versionCode": 202004,
+  "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-android-f6c7356c411a/f6c7356c411a",
+  "sha256": "f6c7356c411ac36b75530a48f9fd9675b7c5408e721705305a0f9989197cbbd6",
+  "size": 16550719,
   "notes": [
-   "التطبيق بقى بنفس شكل نسخة الكمبيوتر",
-   "صف واحد لكل بلد، والبرنامج بيختار السيرفر جوه البلد"
+   "الإصدار 2.2",
+   "فحص البلد من جديد قبل كل محاولة اتصال",
+   "تحديثات أسرع"
   ]
  }
 }
