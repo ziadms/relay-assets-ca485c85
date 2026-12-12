@@ -1,35 +1,39 @@
 {
-  "version": "3.6",
-  "versionCode": 348002,
-  "url": "https://ztec-ar.github.io/1-ziad-tunnel-3.6-a8055cf1.apk",
-  "sha256": "a8055cf1cac0f4ec3297f033ef6c3a8adbf012d3d63109979524042ebe239075",
-  "size": 23436130,
-  "windows": {
-    "version": "1.5.9",
-    "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-00751f73e586/00751f73e586",
-    "sha256": "00751f73e586791d4fe46c91f0ae01286d99347ccbb3dce37b677013fabb5218",
-    "size": 28946432,
-    "notes": [],
-    "files": [
-      {
-        "name": "WinDivert.dll",
-        "sha256": "c1e060ee19444a259b2162f8af0f3fe8c4428a1c6f694dce20de194ac8d7d9a2",
-        "size": 47616,
-        "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-7ff021/bf14c49efb4"
-      },
-      {
-        "name": "WinDivert64.sys",
-        "sha256": "8da085332782708d8767bcace5327a6ec7283c17cfb85e40b03cd2323a90ddc2",
-        "size": 94144,
-        "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-7ff021/cf10eb57ada"
-      }
-    ],
-    "gzip": {
-      "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-00751f73e586/a354dc5d44f1",
-      "size": 10854933,
-      "sha256": "a354dc5d44f179b6bdd1e90402714c40b37eaf0ae88d043af7062ed23fad4dde",
-      "exeSha256": "00751f73e586791d4fe46c91f0ae01286d99347ccbb3dce37b677013fabb5218",
-      "exeSize": 28946432
-    }
+ "version": "3.6",
+ "versionCode": 348002,
+ "url": "https://ztec-ar.github.io/1-ziad-tunnel-3.6-a8055cf1.apk",
+ "sha256": "a8055cf1cac0f4ec3297f033ef6c3a8adbf012d3d63109979524042ebe239075",
+ "size": 23436130,
+ "windows": {
+  "version": "1.6.10",
+  "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-ea7e565180d5/989069326527",
+  "sha256": "9890693265275f2b9f3225906b654f57d1f743f747bda4d5ed701e070e9951a8",
+  "size": 28992512,
+  "notes": [
+   "القايمة بقت صف واحد عليه علامة صح بس، وكل صف بعلم واسم بلد، ومفيش صفوف فاضية.",
+   "الصندوق مش بيتمرر بالعرض.",
+   "نسخة تجريبية للاختبار على ويندوز: الملف مش جواه بيانات دخول، فالبرنامج بيمشي على العُقد المتاحة."
+  ],
+  "files": [
+   {
+    "name": "WinDivert.dll",
+    "sha256": "c1e060ee19444a259b2162f8af0f3fe8c4428a1c6f694dce20de194ac8d7d9a2",
+    "size": 47616,
+    "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-7ff021/bf14c49efb4"
+   },
+   {
+    "name": "WinDivert64.sys",
+    "sha256": "8da085332782708d8767bcace5327a6ec7283c17cfb85e40b03cd2323a90ddc2",
+    "size": 94144,
+    "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-7ff021/cf10eb57ada"
+   }
+  ],
+  "gzip": {
+   "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-ea7e565180d5/b184f6684cee",
+   "size": 10874212,
+   "sha256": "b184f6684ceedf5cae278581535b437c23e927bf80c2d8abd7b244485496bd47",
+   "exeSha256": "9890693265275f2b9f3225906b654f57d1f743f747bda4d5ed701e070e9951a8",
+   "exeSize": 28992512
   }
+ }
 }
