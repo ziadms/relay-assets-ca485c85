@@ -143,15 +143,15 @@
     }
   },
   "android": {
-    "version": "2.10",
-    "versionCode": 210004,
-    "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-android-4bc3d5c26492/4bc3d5c26492",
-    "sha256": "4bc3d5c264920c0de07dd74849b069e9d0e6e2e5e671411ac733b4a9fe15b807",
+    "version": "2.11",
+    "versionCode": 211004,
+    "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-android-9b1bbd253f56/9b1bbd253f56",
+    "sha256": "9b1bbd253f5685790d34fc704fc8ee9307d290885b1c62807fc47983f78ddc2b",
     "size": 18274028,
     "notes": [
-      "الإصدار 2.10",
-      "النفق بيمسك TCP بس، و UDP بيمشي على النت العادي زي الكمبيوتر",
-      "الفيديو المفروض يشتغل"
+      "الإصدار 2.11",
+      "شيل شاشات SNI و DNS والوضع وطلب سيرفر من الموبايل",
+      "الفيديو زي 2.10"
     ]
   }
 }
