@@ -143,15 +143,16 @@
     }
   },
   "android": {
-    "version": "2.6",
-    "versionCode": 206004,
-    "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-android-4504d4bbc495/4504d4bbc495",
-    "sha256": "4504d4bbc495b387771b32224fae4811a00c7846918a6ed5391f9eb0eebcdfa4",
-    "size": 18257644,
+    "version": "2.7",
+    "versionCode": 207004,
+    "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-android-0c8914d8d37b/0c8914d8d37b",
+    "sha256": "0c8914d8d37b9fb59245705296cb3cce3e6716165837c7ea85ed620cf1fe898f",
+    "size": 18265836,
     "notes": [
-      "الإصدار 2.6",
-      "إصلاح الاتصال: النقل بيتحفظ مع البروفايل وبيتجرب على 8443 الأول",
-      "سجل جديد بيقول النقل والـ SNI وهل السوكت محمي"
+      "الإصدار 2.7",
+      "الموبايل بقى شايف نفس صفحة الكمبيوتر",
+      "الأجزاء اللي لسه مش موجودة في الموبايل مخفية مش محذوفة",
+      "زر الفحص في السيرفرات بقى بيشتغل"
     ]
   }
 }
