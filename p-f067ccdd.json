@@ -143,15 +143,16 @@
     }
   },
   "android": {
-    "version": "2.11",
-    "versionCode": 211004,
-    "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-android-9b1bbd253f56/9b1bbd253f56",
-    "sha256": "9b1bbd253f5685790d34fc704fc8ee9307d290885b1c62807fc47983f78ddc2b",
+    "version": "2.13",
+    "versionCode": 213004,
+    "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-android-3889107e4d8f/3889107e4d8f",
+    "sha256": "3889107e4d8f37cc007573ba44d846d8e52da06f2ab81924e3c0096f02933d49",
     "size": 18274028,
     "notes": [
-      "الإصدار 2.11",
-      "شيل شاشات SNI و DNS والوضع وطلب سيرفر من الموبايل",
-      "الفيديو زي 2.10"
+      "الإصدار 2.13",
+      "مفتاح القفل بقى شغال من مكان واحد",
+      "شيل شاشات مش بتعمل حاجة",
+      "الشاشة بقت على قد الموبايل بدون سكرول"
     ]
   }
 }
