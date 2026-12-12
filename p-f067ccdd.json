@@ -5,14 +5,11 @@
   "sha256": "a8055cf1cac0f4ec3297f033ef6c3a8adbf012d3d63109979524042ebe239075",
   "size": 23436130,
   "windows": {
-    "version": "1.6.2",
+    "version": "1.5.9",
     "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-00751f73e586/00751f73e586",
     "sha256": "00751f73e586791d4fe46c91f0ae01286d99347ccbb3dce37b677013fabb5218",
     "size": 28946432,
-    "notes": [
-      "بطاقة السيرفر بتفتح قايمة السيرفرات في صندوق صغير تحت البطاقة، بعلم واسم البلد بس.",
-      "الصندوق بقى بيتحرك مع البطاقة، فمش بيغطيها."
-    ],
+    "notes": [],
     "files": [
       {
         "name": "WinDivert.dll",
