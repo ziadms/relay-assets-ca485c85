@@ -143,15 +143,15 @@
     }
   },
   "android": {
-    "version": "2.9",
-    "versionCode": 209004,
-    "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-android-b979bc9012ae/b979bc9012ae",
-    "sha256": "b979bc9012aec54c4dbd3cf49a8a20783d7d4e51fa53c3f62f2271fbc55ec882",
+    "version": "2.10",
+    "versionCode": 210004,
+    "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-android-4bc3d5c26492/4bc3d5c26492",
+    "sha256": "4bc3d5c264920c0de07dd74849b069e9d0e6e2e5e671411ac733b4a9fe15b807",
     "size": 18274028,
     "notes": [
-      "الإصدار 2.9",
-      "الفيديو: كل UDP مرفوض بيترد عليه فالتطبيق يرجع TCP",
-      "شريط الحالة مش بيغطي الصفحة"
+      "الإصدار 2.10",
+      "النفق بيمسك TCP بس، و UDP بيمشي على النت العادي زي الكمبيوتر",
+      "الفيديو المفروض يشتغل"
     ]
   }
 }
