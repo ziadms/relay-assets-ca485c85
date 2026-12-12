@@ -5,13 +5,13 @@
   "sha256": "a8055cf1cac0f4ec3297f033ef6c3a8adbf012d3d63109979524042ebe239075",
   "size": 23436130,
   "windows": {
-    "version": "1.5.9",
-    "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-bad13fa8cb92/55820c067433",
-    "sha256": "4c42f8e3871b195b8ba01a4e8d94b5c6fd6d8448d97e4b93e7fc5d6bd6b89196",
-    "size": 28939264,
+    "version": "1.6.2",
+    "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-00751f73e586/00751f73e586",
+    "sha256": "00751f73e586791d4fe46c91f0ae01286d99347ccbb3dce37b677013fabb5218",
+    "size": 28946432,
     "notes": [
-      "التحديث بقى بيتثبت من غير ما يعمل نسخة من نفسه، وده اللي كان بيفشل.",
-      "بطاقة السيرفر بتفتح قايمة السيرفرات، واختيار تلقائي أول واحدة."
+      "بطاقة السيرفر بتفتح قايمة السيرفرات في صندوق صغير تحت البطاقة، بعلم واسم البلد بس.",
+      "الصندوق بقى بيتحرك مع البطاقة، فمش بيغطيها."
     ],
     "files": [
       {
@@ -28,11 +28,11 @@
       }
     ],
     "gzip": {
-      "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-bad13fa8cb92/54956f6ec789",
-      "size": 10850358,
-      "sha256": "186d8ea737c99583dff60ddcf3993c69536f7774c47ecb84a2de139da2ab51ea",
-      "exeSha256": "4c42f8e3871b195b8ba01a4e8d94b5c6fd6d8448d97e4b93e7fc5d6bd6b89196",
-      "exeSize": 28939264
+      "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-00751f73e586/a354dc5d44f1",
+      "size": 10854933,
+      "sha256": "a354dc5d44f179b6bdd1e90402714c40b37eaf0ae88d043af7062ed23fad4dde",
+      "exeSha256": "00751f73e586791d4fe46c91f0ae01286d99347ccbb3dce37b677013fabb5218",
+      "exeSize": 28946432
     }
   }
 }
