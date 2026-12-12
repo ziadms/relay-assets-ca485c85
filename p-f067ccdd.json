@@ -143,15 +143,15 @@
     }
   },
   "android": {
-    "version": "2.5",
-    "versionCode": 205004,
-    "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-android-b450d869a8ff/b450d869a8ff",
-    "sha256": "b450d869a8ff81a5f12a30fb4d4d363e73e41c227f0335fbc81a9e5198e91ba8",
-    "size": 16558911,
+    "version": "2.6",
+    "versionCode": 206004,
+    "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-android-4504d4bbc495/4504d4bbc495",
+    "sha256": "4504d4bbc495b387771b32224fae4811a00c7846918a6ed5391f9eb0eebcdfa4",
+    "size": 18257644,
     "notes": [
-      "الإصدار 2.5",
-      "فاحص السيرفرات: كل سيرفر بيتقاس بتحميل حقيقي من خلاله",
-      "الصف بيعرض السرعة، وAuto بيختار الأسرع"
+      "الإصدار 2.6",
+      "إصلاح الاتصال: النقل بيتحفظ مع البروفايل وبيتجرب على 8443 الأول",
+      "سجل جديد بيقول النقل والـ SNI وهل السوكت محمي"
     ]
   }
 }
