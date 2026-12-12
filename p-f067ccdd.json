@@ -143,16 +143,15 @@
     }
   },
   "android": {
-    "version": "2.8",
-    "versionCode": 208004,
-    "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-android-074bf673786c/074bf673786c",
-    "sha256": "074bf673786c1108730a136fceb7cb60813e7461c2f95b03ddda6a5d2c9e6d69",
-    "size": 18269932,
+    "version": "2.9",
+    "versionCode": 209004,
+    "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-android-b979bc9012ae/b979bc9012ae",
+    "sha256": "b979bc9012aec54c4dbd3cf49a8a20783d7d4e51fa53c3f62f2271fbc55ec882",
+    "size": 18274028,
     "notes": [
-      "الإصدار 2.8",
-      "مفتاح قفل الاتصال في الإعدادات",
-      "شيل الطريق اللي كان بيفشل ويضيع 18 ثانية",
-      "السجل بقى يقول سبب فشل الجلسة"
+      "الإصدار 2.9",
+      "الفيديو: كل UDP مرفوض بيترد عليه فالتطبيق يرجع TCP",
+      "شريط الحالة مش بيغطي الصفحة"
     ]
   }
 }
