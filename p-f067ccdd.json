@@ -5,13 +5,12 @@
   "sha256": "a8055cf1cac0f4ec3297f033ef6c3a8adbf012d3d63109979524042ebe239075",
   "size": 23436130,
   "windows": {
-    "version": "1.5.2",
-    "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-bad13fa8cb92/34bfe716666c",
-    "sha256": "c28af41c5b631a27dadca7aa082b1e93842cf1a0e8e974638445ba80e9738ed3",
-    "size": 28928512,
+    "version": "1.5.3",
+    "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-bad13fa8cb92/e34970e7c7b3",
+    "sha256": "d5476bb5d4b858da1531108e7afd4c5ad8f8eb6d4e88af394439259a2789a6c2",
+    "size": 28929536,
     "notes": [
-      "التحديث اللي كان بيقول هيتثبت لما تقفل وتفتح بقى بيتثبت فعلًا.",
-      "التحديث بقى بينزل حوالي 10 ميجا بدل 29."
+      "سطر جديد في السجل بيقول القايمة جاية منين وكام سيرفر فيها."
     ],
     "files": [
       {
@@ -28,11 +27,11 @@
       }
     ],
     "gzip": {
-      "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-bad13fa8cb92/d01b0d36ddd8",
-      "size": 10850062,
-      "sha256": "e875d1a3277403ff553954a97105e4feeb41ac3021cc67e4e21642c04800bf20",
-      "exeSha256": "c28af41c5b631a27dadca7aa082b1e93842cf1a0e8e974638445ba80e9738ed3",
-      "exeSize": 28928512
+      "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-bad13fa8cb92/e678b2709ff7",
+      "size": 10849126,
+      "sha256": "d14898f7c76efe8be40b3901b0bba8c9e9b64aa6257e94ee9947fefb51d4c7cc",
+      "exeSha256": "d5476bb5d4b858da1531108e7afd4c5ad8f8eb6d4e88af394439259a2789a6c2",
+      "exeSize": 28929536
     }
   }
 }
