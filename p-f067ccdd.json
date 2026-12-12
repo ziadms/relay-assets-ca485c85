@@ -5,13 +5,13 @@
  "sha256": "a8055cf1cac0f4ec3297f033ef6c3a8adbf012d3d63109979524042ebe239075",
  "size": 23436130,
  "windows": {
-  "version": "1.6.13",
-  "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-3401ae0c1007/14939edb4d05",
-  "sha256": "14939edb4d054fee3909b5db3fa41c38e9ffc168f55a4e5619305be0f2813fb6",
-  "size": 29004288,
+  "version": "1.6.14",
+  "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-23056b8c51f8/f13e19b3d126",
+  "sha256": "f13e19b3d126ec1a108ea83f186b64285fd781dd3084a85bae35c09608afc7a6",
+  "size": 29015040,
   "notes": [
-   "القايمة بقت صف واحد لكل بلد بدل صف لكل نود، والبرنامج بيختار النود اللي بيشتغل جواها.",
-   "مفيش أي تغيير تاني في الشكل ولا في طريقة الاتصال."
+   "الواجهة بقت تقدر تتحدث لوحدها من غير ما تنزّل البرنامج كله.",
+   "لو ملف الواجهة الجديد مش سليم أو مش مطابق، البرنامج بيرجع للواجهة اللي جواه على الطول."
   ],
   "files": [
    {
@@ -28,11 +28,11 @@
    }
   ],
   "gzip": {
-   "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-3401ae0c1007/b95305dc8376",
-   "size": 10876689,
-   "sha256": "b95305dc8376414f56981a843c6c7da9306e9749df0ce3c6e6993ba8301364fe",
-   "exeSha256": "14939edb4d054fee3909b5db3fa41c38e9ffc168f55a4e5619305be0f2813fb6",
-   "exeSize": 29004288
+   "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-23056b8c51f8/307b795961e4",
+   "size": 10881544,
+   "sha256": "307b795961e4c160052fa064f9e30569d22005a99972469ed409636195641ff8",
+   "exeSha256": "f13e19b3d126ec1a108ea83f186b64285fd781dd3084a85bae35c09608afc7a6",
+   "exeSize": 29015040
   }
  }
 }
