@@ -5,13 +5,13 @@
  "sha256": "a8055cf1cac0f4ec3297f033ef6c3a8adbf012d3d63109979524042ebe239075",
  "size": 23436130,
  "windows": {
-  "version": "1.6.11",
-  "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-e74374f2fd36/82d299a20b1a",
-  "sha256": "82d299a20b1a1086a40673a8dc4b24a551eac8f4fafeb54bd1b36f839581712b",
-  "size": 28993024,
+  "version": "1.6.12",
+  "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-1802bc4930d4/d99cf6659b9b",
+  "sha256": "d99cf6659b9b60fc6fa39b15373e710e888a0ff0dc18e9c3da1fa4db06b17e0f",
+  "size": 28997632,
   "notes": [
-   "زر «إعادة تشغيل» بيظهر بعد ما التحديث ينزل ويتأكد، وتدوس عليه عشان يتثبت ويرجع يشبك لو التونل كان شغال.",
-   "مفيش أي تغيير تاني في الشكل ولا في طريقة الاتصال."
+   "تصليح السطر الإنجليزي في شاشة التحديث، وكل رسايل التحديث بقت عربي.",
+   "البرنامج بقى يفحص التحديث كل ٥ دقايق، وأول ما يلاقي جديد بيفتح الصندوق ويطلع إشعار ويندوز."
   ],
   "files": [
    {
@@ -28,11 +28,11 @@
    }
   ],
   "gzip": {
-   "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-e74374f2fd36/89e683f93654",
-   "size": 10874034,
-   "sha256": "89e683f93654ef58176df33f3a15b1e99366013d45f49367382b731f6dda2bcd",
-   "exeSha256": "82d299a20b1a1086a40673a8dc4b24a551eac8f4fafeb54bd1b36f839581712b",
-   "exeSize": 28993024
+   "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-1802bc4930d4/8ade4bb2fbf5",
+   "size": 10876503,
+   "sha256": "8ade4bb2fbf5c289dde973d4f5f0b36b3e4c464e43d042bc0d1109842d1c2908",
+   "exeSha256": "d99cf6659b9b60fc6fa39b15373e710e888a0ff0dc18e9c3da1fa4db06b17e0f",
+   "exeSize": 28997632
   }
  }
 }
