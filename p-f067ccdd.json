@@ -5,13 +5,15 @@
  "sha256": "a8055cf1cac0f4ec3297f033ef6c3a8adbf012d3d63109979524042ebe239075",
  "size": 23436130,
  "windows": {
-  "version": "1.6.14",
-  "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-23056b8c51f8/f13e19b3d126",
-  "sha256": "f13e19b3d126ec1a108ea83f186b64285fd781dd3084a85bae35c09608afc7a6",
-  "size": 29015040,
+  "version": "1.6.15",
+  "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-cdedcbcb4bb2/ef7b545c93d5",
+  "sha256": "ef7b545c93d565074e1946a9ba617d59a008766187ecb84966454845a84ef84c",
+  "size": 29046272,
   "notes": [
-   "الواجهة بقت تقدر تتحدث لوحدها من غير ما تنزّل البرنامج كله.",
-   "لو ملف الواجهة الجديد مش سليم أو مش مطابق، البرنامج بيرجع للواجهة اللي جواه على الطول."
+   "الإعدادات: التوصيل التلقائي مقفول من الأول، وتحته يفتح مع ويندوز، ويرجع يوصل لو الاتصال قطع.",
+   "الوصل بقى أسرع: بيجرب كده نود في نفس الوقت وبياخد أول واحد بيشتغل فعلاً.",
+   "الـ IP اللي بتخرج بيه بقى باين جنب الحالة مع علم البلد.",
+   "الأيقونة في شريط المهام: دبل كليك بيوصل ويفصل، والعداد بيبان في التلميح."
   ],
   "files": [
    {
@@ -28,11 +30,11 @@
    }
   ],
   "gzip": {
-   "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-23056b8c51f8/307b795961e4",
-   "size": 10881544,
-   "sha256": "307b795961e4c160052fa064f9e30569d22005a99972469ed409636195641ff8",
-   "exeSha256": "f13e19b3d126ec1a108ea83f186b64285fd781dd3084a85bae35c09608afc7a6",
-   "exeSize": 29015040
+   "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-cdedcbcb4bb2/002f28cb1d30",
+   "size": 10891844,
+   "sha256": "002f28cb1d30e797ec6afd9883afc0a6fa66873bf637bc6fc1d5051b73d0ea77",
+   "exeSha256": "ef7b545c93d565074e1946a9ba617d59a008766187ecb84966454845a84ef84c",
+   "exeSize": 29046272
   }
  }
 }
