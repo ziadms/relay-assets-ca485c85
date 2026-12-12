@@ -1,7 +1,7 @@
 {
  "v": 1,
  "version": 1,
- "updated": "2026-12-12T19:23:13",
+ "updated": "2026-12-12T19:28:25",
  "servers": [
   {
    "id": "ss-149-40-57-138-19999",
@@ -364,6 +364,32 @@
    "check_ea_com": "www.ea.com:200 1.517823 531818",
    "check_ekb_eg": "ekb.eg:000 4.999893 0",
    "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt",
+   "expires": null,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "ss-202-50-253-27-19999",
+   "label": "IT 202.50.253.27:19999",
+   "host": "202.50.253.27",
+   "port": 19999,
+   "username": null,
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+   "protocol": "shadowsocks",
+   "method": "aes-256-gcm",
+   "routes": [
+    {
+     "transport": "tcp",
+     "port": 19999,
+     "sni": null
+    }
+   ],
+   "country": "IT",
+   "asn": "GTHost",
+   "upload_kbps": 414,
+   "latency_s": 2.5,
+   "check_ea_com": "www.ea.com:200 1.320530 532058",
+   "check_ekb_eg": "ekb.eg:000 8.000320 0",
+   "source": "github.com/mahdibland/V2RayAggregator sub_merge_base64.txt",
    "expires": null,
    "added": "2026-12-12"
   },
