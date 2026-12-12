@@ -120,5 +120,16 @@
    "exeSha256": "7cd21d7f190ee9fda78e1ff912a4cf381724d20e525c743dc59d1fc0304a8c01",
    "exeSize": 29143040
   }
+ },
+ "android": {
+  "version": "2.1",
+  "versionCode": 201004,
+  "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-android-91f3017640c0/91f3017640c0",
+  "sha256": "91f3017640c0e1b3ea3a8b32b3fd40914024d7a5741d0f6cb47113494c82c955",
+  "size": 16542527,
+  "notes": [
+   "التطبيق بقى بنفس شكل نسخة الكمبيوتر",
+   "صف واحد لكل بلد، والبرنامج بيختار السيرفر جوه البلد"
+  ]
  }
 }
