@@ -134,15 +134,15 @@
   }
  },
  "android": {
-  "version": "2.2",
-  "versionCode": 202004,
-  "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-android-f6c7356c411a/f6c7356c411a",
-  "sha256": "f6c7356c411ac36b75530a48f9fd9675b7c5408e721705305a0f9989197cbbd6",
+  "version": "2.3",
+  "versionCode": 203004,
+  "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-android-3a559724f3d7/3a559724f3d7",
+  "sha256": "3a559724f3d7a0c80da9bc13dd20cf94d643e2ec9e51cccd73137ed0aca98362",
   "size": 16550719,
   "notes": [
-   "الإصدار 2.2",
-   "فحص البلد من جديد قبل كل محاولة اتصال",
-   "تحديثات أسرع"
+   "الإصدار 2.3",
+   "زياد-تونل باسمه الجديد",
+   "شيل زر شريط المهام ووضع البروكسي من الموبايل"
   ]
  }
 }
