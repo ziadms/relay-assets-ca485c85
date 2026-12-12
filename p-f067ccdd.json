@@ -5,13 +5,13 @@
   "sha256": "a8055cf1cac0f4ec3297f033ef6c3a8adbf012d3d63109979524042ebe239075",
   "size": 23436130,
   "windows": {
-    "version": "1.5.7",
-    "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-bad13fa8cb92/d071ae2cc70e",
-    "sha256": "3c415f5550813879943121405735b10fcdc525172610bbd619d33f03463b5368",
-    "size": 28937216,
+    "version": "1.5.9",
+    "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-bad13fa8cb92/55820c067433",
+    "sha256": "4c42f8e3871b195b8ba01a4e8d94b5c6fd6d8448d97e4b93e7fc5d6bd6b89196",
+    "size": 28939264,
     "notes": [
-      "بطاقة السيرفر بقت بتفتح قايمة السيرفرات، واختيار تلقائي أول واحدة فيها.",
-      "قايمة السيرفرات بقت بتتحدث لوحدها من غير ما تنزّل نسخة جديدة."
+      "التحديث بقى بيتثبت من غير ما يعمل نسخة من نفسه، وده اللي كان بيفشل.",
+      "بطاقة السيرفر بتفتح قايمة السيرفرات، واختيار تلقائي أول واحدة."
     ],
     "files": [
       {
@@ -28,11 +28,11 @@
       }
     ],
     "gzip": {
-      "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-bad13fa8cb92/886c79c5861d",
-      "size": 10849413,
-      "sha256": "1b48a1af0d6df6dd4766add41598a97cdf381a36bec24d53fde42d8e86a54314",
-      "exeSha256": "3c415f5550813879943121405735b10fcdc525172610bbd619d33f03463b5368",
-      "exeSize": 28937216
+      "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-bad13fa8cb92/54956f6ec789",
+      "size": 10850358,
+      "sha256": "186d8ea737c99583dff60ddcf3993c69536f7774c47ecb84a2de139da2ab51ea",
+      "exeSha256": "4c42f8e3871b195b8ba01a4e8d94b5c6fd6d8448d97e4b93e7fc5d6bd6b89196",
+      "exeSize": 28939264
     }
   }
 }
