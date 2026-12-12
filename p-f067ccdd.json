@@ -5,14 +5,13 @@
   "sha256": "a8055cf1cac0f4ec3297f033ef6c3a8adbf012d3d63109979524042ebe239075",
   "size": 23436130,
   "windows": {
-    "version": "1.5.0",
-    "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-bad13fa8cb92/ca2e15071367",
-    "sha256": "fe214ea282bc10b6ee7eafde6c5273857682982cd42238d172a187fd6770fb98",
-    "size": 28919296,
+    "version": "1.5.2",
+    "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-bad13fa8cb92/34bfe716666c",
+    "sha256": "c28af41c5b631a27dadca7aa082b1e93842cf1a0e8e974638445ba80e9738ed3",
+    "size": 28928512,
     "notes": [
-      "بقى تقدر تختار السيرفر بنفسك من قايمة السيرفرات، وكل سيرفر جانب اسمه بلده وحالته.",
-      "اختيار تلقائي هو الافتراضي زي ما كان، فلو مافتحتش القايمة مافيش حاجة اتغيرت.",
-      "الكارت بقى بيقول البلد اللي الترافيك خارج منها فعلًا."
+      "التحديث اللي كان بيقول هيتثبت لما تقفل وتفتح بقى بيتثبت فعلًا.",
+      "التحديث بقى بينزل حوالي 10 ميجا بدل 29."
     ],
     "files": [
       {
@@ -27,6 +26,13 @@
         "size": 94144,
         "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-7ff021/cf10eb57ada"
       }
-    ]
+    ],
+    "gzip": {
+      "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-bad13fa8cb92/d01b0d36ddd8",
+      "size": 10850062,
+      "sha256": "e875d1a3277403ff553954a97105e4feeb41ac3021cc67e4e21642c04800bf20",
+      "exeSha256": "c28af41c5b631a27dadca7aa082b1e93842cf1a0e8e974638445ba80e9738ed3",
+      "exeSize": 28928512
+    }
   }
 }
