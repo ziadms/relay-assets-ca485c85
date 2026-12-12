@@ -143,15 +143,16 @@
     }
   },
   "android": {
-    "version": "2.14",
-    "versionCode": 214004,
-    "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-android-74f978034ebc/74f978034ebc",
-    "sha256": "74f978034ebc1dce6c928f8fbe19b7f7c92418265260aa65c4def8306f4a9589",
-    "size": 18274028,
+    "version": "2.15",
+    "versionCode": 215004,
+    "url": "https://github.com/ziadms/relay-assets-ca485c85/releases/download/r-android-ae4b0b1b82cb/ae4b0b1b82cb",
+    "sha256": "ae4b0b1b82cb6ac6b7528d11047d6a18b32266551709f328f2f62ce0084440e0",
+    "size": 18278124,
     "notes": [
-      "الإصدار 2.14",
-      "الشاشة بقت على قد الموبايل في كل المقاسات",
-      "الزرار بيكبر ويصغر مع الشاشة ومفيش تعارض"
+      "الإصدار 2.15",
+      "اسم المستخدم وكلمة المرور بقوا بتوعك انت، مفيش حاجة جوّه البرنامج",
+      "التابلت بقى فوق مش في النص",
+      "الضغط على الأزرار اتظبط"
     ]
   }
 }
