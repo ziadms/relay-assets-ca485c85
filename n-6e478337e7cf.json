@@ -1,38 +1,12 @@
 {
  "v": 1,
  "version": 1,
- "updated": "2026-12-12T19:38:56",
+ "updated": "2026-12-14T10:37:02",
  "servers": [
   {
-   "id": "ss-149-40-57-138-19999",
+   "id": "ss-23-150-152-38-19999",
    "label": "\u0627\u0644\u0648\u0644\u0627\u064a\u0627\u062a \u0627\u0644\u0645\u062a\u062d\u062f\u0629 - \u0633\u0631\u064a\u0639",
-   "host": "149.40.57.138",
-   "port": 19999,
-   "username": null,
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-   "protocol": "shadowsocks",
-   "method": "aes-256-gcm",
-   "routes": [
-    {
-     "transport": "tcp",
-     "port": 19999,
-     "sni": null
-    }
-   ],
-   "country": "US",
-   "asn": "Datacamp Limited",
-   "upload_kbps": 1339,
-   "latency_s": 0.8,
-   "check_ea_com": "www.ea.com:200 0.747964 530477",
-   "check_ekb_eg": "ekb.eg:000 5.000295 0",
-   "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt",
-   "expires": null,
-   "added": "2026-12-12"
-  },
-  {
-   "id": "ss-167-88-63-99-19999",
-   "label": "\u0627\u0644\u0648\u0644\u0627\u064a\u0627\u062a \u0627\u0644\u0645\u062a\u062d\u062f\u0629 - \u0633\u0631\u064a\u0639",
-   "host": "167.88.63.99",
+   "host": "23.150.152.38",
    "port": 19999,
    "username": null,
    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
@@ -47,13 +21,12 @@
    ],
    "country": "US",
    "asn": "GTHost",
-   "upload_kbps": 1263,
-   "latency_s": 0.8,
-   "check_ea_com": "www.ea.com:200 0.704214 530365",
-   "check_ekb_eg": "ekb.eg:000 5.000463 0",
-   "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt",
+   "upload_kbps": 3726,
+   "latency_s": 0.27,
+   "check_ea_com": "200 0.231985",
+   "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt (2026-12-14)",
    "expires": null,
-   "added": "2026-12-12"
+   "added": "2026-12-14"
   },
   {
    "id": "ss-216-106-178-169-19999",
@@ -73,91 +46,237 @@
    ],
    "country": "US",
    "asn": "GTHost",
-   "upload_kbps": 1191,
-   "latency_s": 0.9,
-   "check_ea_com": "www.ea.com:200 0.551007 530478",
-   "check_ekb_eg": "ekb.eg:000 5.000413 0",
+   "upload_kbps": 1568,
+   "latency_s": 0.65,
+   "check_ea_com": "200 0.539988",
    "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt",
    "expires": null,
-   "added": "2026-12-12"
+   "added": "2026-12-14"
   },
   {
-   "id": "ss-82-38-31-194-8080",
-   "label": "\u0647\u0648\u0644\u0646\u062f\u0627 - \u0645\u062a\u0648\u0633\u0637",
-   "host": "82.38.31.194",
-   "port": 8080,
+   "id": "ss-149-40-57-138-19999",
+   "label": "\u0627\u0644\u0648\u0644\u0627\u064a\u0627\u062a \u0627\u0644\u0645\u062a\u062d\u062f\u0629 - \u0633\u0631\u064a\u0639",
+   "host": "149.40.57.138",
+   "port": 19999,
    "username": null,
-   "password": "k1dBOmOB4oqi7Ump37a1bQ",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
    "protocol": "shadowsocks",
-   "method": "chacha20-ietf-poly1305",
+   "method": "aes-256-gcm",
    "routes": [
     {
      "transport": "tcp",
-     "port": 8080,
+     "port": 19999,
      "sni": null
     }
    ],
-   "country": "NL",
-   "asn": "Greenhost BV",
-   "upload_kbps": 728,
-   "latency_s": 1.4,
-   "check_ea_com": "www.ea.com:200 1.131777 531944",
-   "check_ekb_eg": "ekb.eg:000 4.999073 0",
+   "country": "US",
+   "asn": "Datacamp Limited",
+   "upload_kbps": 1478,
+   "latency_s": 0.69,
+   "check_ea_com": "200 0.566716",
    "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt",
    "expires": null,
-   "added": "2026-12-12"
+   "added": "2026-12-14"
   },
   {
-   "id": "ss-82-38-31-202-8080",
-   "label": "\u0647\u0648\u0644\u0646\u062f\u0627 - \u0645\u062a\u0648\u0633\u0637",
-   "host": "82.38.31.202",
-   "port": 8080,
+   "id": "ss-38-91-100-39-19999",
+   "label": "\u0627\u0644\u0648\u0644\u0627\u064a\u0627\u062a \u0627\u0644\u0645\u062a\u062d\u062f\u0629 - \u0633\u0631\u064a\u0639",
+   "host": "38.91.100.39",
+   "port": 19999,
    "username": null,
-   "password": "k1dBOmOB4oqi7Ump37a1bQ",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
    "protocol": "shadowsocks",
-   "method": "chacha20-ietf-poly1305",
+   "method": "aes-256-gcm",
    "routes": [
     {
      "transport": "tcp",
-     "port": 8080,
+     "port": 19999,
      "sni": null
     }
    ],
-   "country": "NL",
-   "asn": "Greenhost BV",
-   "upload_kbps": 728,
-   "latency_s": 1.4,
-   "check_ea_com": "www.ea.com:200 1.124236 531944",
-   "check_ekb_eg": "ekb.eg:000 5.000810 0",
-   "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt",
+   "country": "US",
+   "asn": "GTHost",
+   "upload_kbps": 1296,
+   "latency_s": 0.79,
+   "check_ea_com": "200 0.664975",
+   "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt (2026-12-14)",
    "expires": null,
-   "added": "2026-12-12"
+   "added": "2026-12-14"
   },
   {
-   "id": "ss-82-38-31-66-8080",
-   "label": "\u0647\u0648\u0644\u0646\u062f\u0627 - \u0645\u062a\u0648\u0633\u0637",
-   "host": "82.38.31.66",
-   "port": 8080,
+   "id": "ss-15-204-247-244-443",
+   "label": "\u0627\u0644\u0648\u0644\u0627\u064a\u0627\u062a \u0627\u0644\u0645\u062a\u062d\u062f\u0629 - \u0633\u0631\u064a\u0639",
+   "host": "15.204.247.244",
+   "port": 443,
    "username": null,
-   "password": "oZIoA69Q8yhcQV8ka3Pa3A",
+   "password": "pKEW8JPByTVTLtM",
    "protocol": "shadowsocks",
-   "method": "chacha20-ietf-poly1305",
+   "method": "aes-256-gcm",
    "routes": [
     {
      "transport": "tcp",
-     "port": 8080,
+     "port": 443,
      "sni": null
     }
    ],
-   "country": "NL",
-   "asn": "Greenhost BV",
-   "upload_kbps": 728,
-   "latency_s": 1.4,
-   "check_ea_com": "www.ea.com:200 1.106555 531944",
-   "check_ekb_eg": "ekb.eg:000 4.999139 0",
+   "country": "US",
+   "asn": "OVH SAS",
+   "upload_kbps": 1294,
+   "latency_s": 0.79,
+   "check_ea_com": "200 0.713529",
    "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt",
    "expires": null,
-   "added": "2026-12-12"
+   "added": "2026-12-14"
+  },
+  {
+   "id": "ss-167-88-63-99-19999",
+   "label": "\u0627\u0644\u0648\u0644\u0627\u064a\u0627\u062a \u0627\u0644\u0645\u062a\u062d\u062f\u0629 - \u0633\u0631\u064a\u0639",
+   "host": "167.88.63.99",
+   "port": 19999,
+   "username": null,
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+   "protocol": "shadowsocks",
+   "method": "aes-256-gcm",
+   "routes": [
+    {
+     "transport": "tcp",
+     "port": 19999,
+     "sni": null
+    }
+   ],
+   "country": "US",
+   "asn": "GTHost",
+   "upload_kbps": 1235,
+   "latency_s": 0.83,
+   "check_ea_com": "200 0.626230",
+   "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt",
+   "expires": null,
+   "added": "2026-12-14"
+  },
+  {
+   "id": "ss-38-121-43-231-19999",
+   "label": "\u0627\u0644\u0648\u0644\u0627\u064a\u0627\u062a \u0627\u0644\u0645\u062a\u062d\u062f\u0629 - \u0633\u0631\u064a\u0639",
+   "host": "38.121.43.231",
+   "port": 19999,
+   "username": null,
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+   "protocol": "shadowsocks",
+   "method": "aes-256-gcm",
+   "routes": [
+    {
+     "transport": "tcp",
+     "port": 19999,
+     "sni": null
+    }
+   ],
+   "country": "US",
+   "asn": "GTHost",
+   "upload_kbps": 1222,
+   "latency_s": 0.84,
+   "check_ea_com": "200 0.590867",
+   "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt (2026-12-14)",
+   "expires": null,
+   "added": "2026-12-14"
+  },
+  {
+   "id": "ss-84-20-27-183-19999",
+   "label": "\u0627\u0644\u0648\u0644\u0627\u064a\u0627\u062a \u0627\u0644\u0645\u062a\u062d\u062f\u0629 - \u0633\u0631\u064a\u0639",
+   "host": "84.20.27.183",
+   "port": 19999,
+   "username": null,
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+   "protocol": "shadowsocks",
+   "method": "aes-256-gcm",
+   "routes": [
+    {
+     "transport": "tcp",
+     "port": 19999,
+     "sni": null
+    }
+   ],
+   "country": "US",
+   "asn": "Datacamp Limited",
+   "upload_kbps": 1171,
+   "latency_s": 0.87,
+   "check_ea_com": "200 0.729852",
+   "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt (2026-12-14)",
+   "expires": null,
+   "added": "2026-12-14"
+  },
+  {
+   "id": "ss-51-79-85-185-8118",
+   "label": "\u0643\u0646\u062f\u0627 - \u0633\u0631\u064a\u0639",
+   "host": "51.79.85.185",
+   "port": 8118,
+   "username": null,
+   "password": "cdBIDV42DCwnfIN",
+   "protocol": "shadowsocks",
+   "method": "aes-256-gcm",
+   "routes": [
+    {
+     "transport": "tcp",
+     "port": 8118,
+     "sni": null
+    }
+   ],
+   "country": "CA",
+   "asn": "OVH SAS",
+   "upload_kbps": 1037,
+   "latency_s": 0.99,
+   "check_ea_com": "200 0.725215",
+   "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt (2026-12-14)",
+   "expires": null,
+   "added": "2026-12-14"
+  },
+  {
+   "id": "ss-185-176-206-9-19999",
+   "label": "\u0627\u0644\u0645\u0645\u0644\u0643\u0629 \u0627\u0644\u0645\u062a\u062d\u062f\u0629 - \u0645\u062a\u0648\u0633\u0637",
+   "host": "185.176.206.9",
+   "port": 19999,
+   "username": null,
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+   "protocol": "shadowsocks",
+   "method": "aes-256-gcm",
+   "routes": [
+    {
+     "transport": "tcp",
+     "port": 19999,
+     "sni": null
+    }
+   ],
+   "country": "GB",
+   "asn": "GTHost",
+   "upload_kbps": 736,
+   "latency_s": 1.39,
+   "check_ea_com": "200 1.163044",
+   "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt (2026-12-14)",
+   "expires": null,
+   "added": "2026-12-14"
+  },
+  {
+   "id": "ss-38-114-120-221-19999",
+   "label": "\u0627\u0644\u0645\u0645\u0644\u0643\u0629 \u0627\u0644\u0645\u062a\u062d\u062f\u0629 - \u0645\u062a\u0648\u0633\u0637",
+   "host": "38.114.120.221",
+   "port": 19999,
+   "username": null,
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+   "protocol": "shadowsocks",
+   "method": "aes-256-gcm",
+   "routes": [
+    {
+     "transport": "tcp",
+     "port": 19999,
+     "sni": null
+    }
+   ],
+   "country": "GB",
+   "asn": "GTHost",
+   "upload_kbps": 724,
+   "latency_s": 1.41,
+   "check_ea_com": "200 1.434964",
+   "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt (2026-12-14)",
+   "expires": null,
+   "added": "2026-12-14"
   },
   {
    "id": "ss-193-29-139-198-8080",
@@ -177,153 +296,22 @@
    ],
    "country": "NL",
    "asn": "Greenhost BV",
-   "upload_kbps": 726,
-   "latency_s": 1.4,
-   "check_ea_com": "www.ea.com:200 1.268012 531944",
-   "check_ekb_eg": "ekb.eg:000 5.000411 0",
+   "upload_kbps": 660,
+   "latency_s": 1.55,
+   "check_ea_com": "200 1.251438",
    "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt",
    "expires": null,
-   "added": "2026-12-12"
+   "added": "2026-12-14"
   },
   {
-   "id": "ss-82-38-31-47-8080",
-   "label": "\u0647\u0648\u0644\u0646\u062f\u0627 - \u0645\u062a\u0648\u0633\u0637",
-   "host": "82.38.31.47",
-   "port": 8080,
-   "username": null,
-   "password": "oZIoA69Q8yhcQV8ka3Pa3A",
-   "protocol": "shadowsocks",
-   "method": "chacha20-ietf-poly1305",
-   "routes": [
-    {
-     "transport": "tcp",
-     "port": 8080,
-     "sni": null
-    }
-   ],
-   "country": "NL",
-   "asn": "Greenhost BV",
-   "upload_kbps": 726,
-   "latency_s": 1.4,
-   "check_ea_com": "www.ea.com:200 2.685900 531944",
-   "check_ekb_eg": "ekb.eg:000 5.000144 0",
-   "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt",
-   "expires": null,
-   "added": "2026-12-12"
-  },
-  {
-   "id": "ss-82-38-31-49-8080",
-   "label": "\u0647\u0648\u0644\u0646\u062f\u0627 - \u0645\u062a\u0648\u0633\u0637",
-   "host": "82.38.31.49",
-   "port": 8080,
-   "username": null,
-   "password": "oZIoA69Q8yhcQV8ka3Pa3A",
-   "protocol": "shadowsocks",
-   "method": "chacha20-ietf-poly1305",
-   "routes": [
-    {
-     "transport": "tcp",
-     "port": 8080,
-     "sni": null
-    }
-   ],
-   "country": "NL",
-   "asn": "Greenhost BV",
-   "upload_kbps": 720,
-   "latency_s": 1.4,
-   "check_ea_com": "www.ea.com:200 3.081624 531944",
-   "check_ekb_eg": "ekb.eg:000 5.001034 0",
-   "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt",
-   "expires": null,
-   "added": "2026-12-12"
-  },
-  {
-   "id": "ss-82-38-31-48-8080",
-   "label": "\u0647\u0648\u0644\u0646\u062f\u0627 - \u0645\u062a\u0648\u0633\u0637",
-   "host": "82.38.31.48",
-   "port": 8080,
-   "username": null,
-   "password": "oZIoA69Q8yhcQV8ka3Pa3A",
-   "protocol": "shadowsocks",
-   "method": "chacha20-ietf-poly1305",
-   "routes": [
-    {
-     "transport": "tcp",
-     "port": 8080,
-     "sni": null
-    }
-   ],
-   "country": "NL",
-   "asn": "Greenhost BV",
-   "upload_kbps": 681,
-   "latency_s": 1.5,
-   "check_ea_com": "www.ea.com:200 2.303351 531944",
-   "check_ekb_eg": "ekb.eg:000 5.001047 0",
-   "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt",
-   "expires": null,
-   "added": "2026-12-12"
-  },
-  {
-   "id": "ss-82-38-31-206-8080",
-   "label": "\u0647\u0648\u0644\u0646\u062f\u0627 - \u0645\u062a\u0648\u0633\u0637",
-   "host": "82.38.31.206",
-   "port": 8080,
-   "username": null,
-   "password": "k1dBOmOB4oqi7Ump37a1bQ",
-   "protocol": "shadowsocks",
-   "method": "chacha20-ietf-poly1305",
-   "routes": [
-    {
-     "transport": "tcp",
-     "port": 8080,
-     "sni": null
-    }
-   ],
-   "country": "NL",
-   "asn": "Greenhost BV",
-   "upload_kbps": 642,
-   "latency_s": 1.6,
-   "check_ea_com": "www.ea.com:200 1.147327 531944",
-   "check_ekb_eg": "ekb.eg:000 5.000767 0",
-   "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt",
-   "expires": null,
-   "added": "2026-12-12"
-  },
-  {
-   "id": "ss-82-38-31-205-8080",
-   "label": "\u0647\u0648\u0644\u0646\u062f\u0627 - \u0645\u062a\u0648\u0633\u0637",
-   "host": "82.38.31.205",
-   "port": 8080,
-   "username": null,
-   "password": "k1dBOmOB4oqi7Ump37a1bQ",
-   "protocol": "shadowsocks",
-   "method": "chacha20-ietf-poly1305",
-   "routes": [
-    {
-     "transport": "tcp",
-     "port": 8080,
-     "sni": null
-    }
-   ],
-   "country": "NL",
-   "asn": "Greenhost BV",
-   "upload_kbps": 599,
-   "latency_s": 1.7,
-   "check_ea_com": "www.ea.com:200 1.152583 531944",
-   "check_ekb_eg": "ekb.eg:000 5.000549 0",
-   "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt",
-   "expires": null,
-   "added": "2026-12-12"
-  },
-  {
-   "id": "ss-84-247-155-196-443",
-   "label": "\u0627\u0644\u064a\u0627\u0628\u0627\u0646 - \u0645\u062a\u0648\u0633\u0637",
-   "host": "84.247.155.196",
+   "id": "ss-108-181-121-170-443",
+   "label": "\u0625\u0633\u0628\u0627\u0646\u064a\u0627 - \u0645\u062a\u0648\u0633\u0637",
+   "host": "108.181.121.170",
    "port": 443,
    "username": null,
-   "password": "3eOFeNssde7PYYMv",
+   "password": "qItG8SueYQcP",
    "protocol": "shadowsocks",
-   "method": "aes-256-gcm",
+   "method": "chacha20-ietf-poly1305",
    "routes": [
     {
      "transport": "tcp",
@@ -331,45 +319,18 @@
      "sni": null
     }
    ],
-   "country": "JP",
-   "asn": "Contabo GmbH",
-   "upload_kbps": 510,
-   "latency_s": 2.0,
-   "check_ea_com": "www.ea.com:200 2.437906 530365",
-   "check_ekb_eg": "ekb.eg:000 5.000529 0",
-   "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt",
+   "country": "ES",
+   "asn": "Psychz Networks",
+   "upload_kbps": 628,
+   "latency_s": 1.63,
+   "check_ea_com": "200 1.498940",
+   "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt (2026-12-14)",
    "expires": null,
-   "added": "2026-12-12"
-  },
-  {
-   "id": "ss-152-53-1-57-8388",
-   "label": "\u0627\u0644\u0646\u0645\u0633\u0627 - \u0639\u0627\u062f\u064a",
-   "host": "152.53.1.57",
-   "port": 8388,
-   "username": null,
-   "password": "AdawffFMHymlasRb0VOP3HFf7sTG5sJx",
-   "protocol": "shadowsocks",
-   "method": "chacha20-ietf-poly1305",
-   "routes": [
-    {
-     "transport": "tcp",
-     "port": 8388,
-     "sni": null
-    }
-   ],
-   "country": "AT",
-   "asn": "ANX",
-   "upload_kbps": 483,
-   "latency_s": 2.1,
-   "check_ea_com": "www.ea.com:200 1.517823 531818",
-   "check_ekb_eg": "ekb.eg:000 4.999893 0",
-   "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt",
-   "expires": null,
-   "added": "2026-12-12"
+   "added": "2026-12-14"
   },
   {
    "id": "ss-202-50-253-27-19999",
-   "label": "\u0625\u064a\u0637\u0627\u0644\u064a\u0627 - \u0639\u0627\u062f\u064a",
+   "label": "\u0625\u064a\u0637\u0627\u0644\u064a\u0627 - \u0645\u062a\u0648\u0633\u0637",
    "host": "202.50.253.27",
    "port": 19999,
    "username": null,
@@ -385,43 +346,66 @@
    ],
    "country": "IT",
    "asn": "GTHost",
-   "upload_kbps": 414,
-   "latency_s": 2.5,
-   "check_ea_com": "www.ea.com:200 1.320530 532058",
-   "check_ekb_eg": "ekb.eg:000 8.000320 0",
-   "source": "github.com/mahdibland/V2RayAggregator sub_merge_base64.txt",
+   "upload_kbps": 596,
+   "latency_s": 1.72,
+   "check_ea_com": "200 1.447392",
+   "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt",
    "expires": null,
-   "added": "2026-12-12"
+   "added": "2026-12-14"
   },
   {
-   "id": "ss-82-38-31-184-8080",
-   "label": "\u0647\u0648\u0644\u0646\u062f\u0627 - \u0639\u0627\u062f\u064a",
-   "host": "82.38.31.184",
-   "port": 8080,
+   "id": "ss-138-199-55-243-19999",
+   "label": "\u0627\u0644\u0633\u0648\u064a\u062f - \u0645\u062a\u0648\u0633\u0637",
+   "host": "138.199.55.243",
+   "port": 19999,
    "username": null,
-   "password": "k1dBOmOB4oqi7Ump37a1bQ",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
    "protocol": "shadowsocks",
-   "method": "chacha20-ietf-poly1305",
+   "method": "aes-256-gcm",
    "routes": [
     {
      "transport": "tcp",
-     "port": 8080,
+     "port": 19999,
      "sni": null
     }
    ],
-   "country": "NL",
-   "asn": "Greenhost BV",
-   "upload_kbps": 379,
-   "latency_s": 2.7,
-   "check_ea_com": "www.ea.com:200 1.195516 531944",
-   "check_ekb_eg": "ekb.eg:000 5.000484 0",
-   "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt",
+   "country": "SE",
+   "asn": "Datacamp Limited",
+   "upload_kbps": 592,
+   "latency_s": 1.73,
+   "check_ea_com": "200 1.367903",
+   "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt (2026-12-14)",
    "expires": null,
-   "added": "2026-12-12"
+   "added": "2026-12-14"
+  },
+  {
+   "id": "ss-82-110-60-9-19999",
+   "label": "\u0627\u0644\u0645\u0645\u0644\u0643\u0629 \u0627\u0644\u0645\u062a\u062d\u062f\u0629 - \u0645\u062a\u0648\u0633\u0637",
+   "host": "82.110.60.9",
+   "port": 19999,
+   "username": null,
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+   "protocol": "shadowsocks",
+   "method": "aes-256-gcm",
+   "routes": [
+    {
+     "transport": "tcp",
+     "port": 19999,
+     "sni": null
+    }
+   ],
+   "country": "GB",
+   "asn": "Datacamp Limited",
+   "upload_kbps": 585,
+   "latency_s": 1.75,
+   "check_ea_com": "200 1.360117",
+   "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt (2026-12-14)",
+   "expires": null,
+   "added": "2026-12-14"
   },
   {
    "id": "ss-57-131-27-21-8388",
-   "label": "\u0625\u064a\u0637\u0627\u0644\u064a\u0627 - \u0639\u0627\u062f\u064a",
+   "label": "\u0625\u064a\u0637\u0627\u0644\u064a\u0627 - \u0645\u062a\u0648\u0633\u0637",
    "host": "57.131.27.21",
    "port": 8388,
    "username": null,
@@ -437,18 +421,117 @@
    ],
    "country": "IT",
    "asn": "OVH SAS",
-   "upload_kbps": 367,
-   "latency_s": 2.8,
-   "check_ea_com": "www.ea.com:200 1.903682 531820",
-   "check_ekb_eg": "ekb.eg:000 1.997457 0",
+   "upload_kbps": 584,
+   "latency_s": 1.75,
+   "check_ea_com": "200 3.528024",
    "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt",
    "expires": null,
-   "added": "2026-12-12"
+   "added": "2026-12-14"
   },
   {
-   "id": "ss-82-38-31-208-8080",
-   "label": "\u0647\u0648\u0644\u0646\u062f\u0627 - \u0639\u0627\u062f\u064a",
-   "host": "82.38.31.208",
+   "id": "ss-202-50-253-63-19999",
+   "label": "\u0625\u064a\u0637\u0627\u0644\u064a\u0627 - \u0645\u062a\u0648\u0633\u0637",
+   "host": "202.50.253.63",
+   "port": 19999,
+   "username": null,
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+   "protocol": "shadowsocks",
+   "method": "aes-256-gcm",
+   "routes": [
+    {
+     "transport": "tcp",
+     "port": 19999,
+     "sni": null
+    }
+   ],
+   "country": "IT",
+   "asn": "GTHost",
+   "upload_kbps": 579,
+   "latency_s": 1.77,
+   "check_ea_com": "200 1.388941",
+   "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt (2026-12-14)",
+   "expires": null,
+   "added": "2026-12-14"
+  },
+  {
+   "id": "ss-152-53-1-57-8388",
+   "label": "\u0627\u0644\u0646\u0645\u0633\u0627 - \u0645\u062a\u0648\u0633\u0637",
+   "host": "152.53.1.57",
+   "port": 8388,
+   "username": null,
+   "password": "AdawffFMHymlasRb0VOP3HFf7sTG5sJx",
+   "protocol": "shadowsocks",
+   "method": "chacha20-ietf-poly1305",
+   "routes": [
+    {
+     "transport": "tcp",
+     "port": 8388,
+     "sni": null
+    }
+   ],
+   "country": "AT",
+   "asn": "ANX",
+   "upload_kbps": 568,
+   "latency_s": 1.8,
+   "check_ea_com": "200 1.615082",
+   "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt",
+   "expires": null,
+   "added": "2026-12-14"
+  },
+  {
+   "id": "ss-149-88-107-74-19999",
+   "label": "\u0633\u0646\u063a\u0627\u0641\u0648\u0631\u0629 - \u0645\u062a\u0648\u0633\u0637",
+   "host": "149.88.107.74",
+   "port": 19999,
+   "username": null,
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+   "protocol": "shadowsocks",
+   "method": "aes-256-gcm",
+   "routes": [
+    {
+     "transport": "tcp",
+     "port": 19999,
+     "sni": null
+    }
+   ],
+   "country": "SG",
+   "asn": "Datacamp Limited",
+   "upload_kbps": 529,
+   "latency_s": 1.94,
+   "check_ea_com": "200 1.668042",
+   "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt (2026-12-14)",
+   "expires": null,
+   "added": "2026-12-14"
+  },
+  {
+   "id": "ss-79-127-184-104-19999",
+   "label": "\u0633\u0648\u064a\u0633\u0631\u0627 - \u0645\u062a\u0648\u0633\u0637",
+   "host": "79.127.184.104",
+   "port": 19999,
+   "username": null,
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+   "protocol": "shadowsocks",
+   "method": "aes-256-gcm",
+   "routes": [
+    {
+     "transport": "tcp",
+     "port": 19999,
+     "sni": null
+    }
+   ],
+   "country": "CH",
+   "asn": "Datacamp Limited",
+   "upload_kbps": 525,
+   "latency_s": 1.95,
+   "check_ea_com": "200 1.379731",
+   "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt",
+   "expires": null,
+   "added": "2026-12-14"
+  },
+  {
+   "id": "ss-82-38-31-194-8080",
+   "label": "\u0647\u0648\u0644\u0646\u062f\u0627 - \u0645\u062a\u0648\u0633\u0637",
+   "host": "82.38.31.194",
    "port": 8080,
    "username": null,
    "password": "k1dBOmOB4oqi7Ump37a1bQ",
@@ -463,13 +546,112 @@
    ],
    "country": "NL",
    "asn": "Greenhost BV",
-   "upload_kbps": 354,
-   "latency_s": 2.9,
-   "check_ea_com": "www.ea.com:200 1.211631 531706",
-   "check_ekb_eg": "ekb.eg:000 5.000642 0",
+   "upload_kbps": 520,
+   "latency_s": 1.97,
+   "check_ea_com": "200 1.502070",
    "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt",
    "expires": null,
-   "added": "2026-12-12"
+   "added": "2026-12-14"
+  },
+  {
+   "id": "ss-149-88-106-74-19999",
+   "label": "\u0633\u0646\u063a\u0627\u0641\u0648\u0631\u0629 - \u0645\u062a\u0648\u0633\u0637",
+   "host": "149.88.106.74",
+   "port": 19999,
+   "username": null,
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+   "protocol": "shadowsocks",
+   "method": "aes-256-gcm",
+   "routes": [
+    {
+     "transport": "tcp",
+     "port": 19999,
+     "sni": null
+    }
+   ],
+   "country": "SG",
+   "asn": "Datacamp Limited",
+   "upload_kbps": 518,
+   "latency_s": 1.98,
+   "check_ea_com": "200 1.655088",
+   "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt (2026-12-14)",
+   "expires": null,
+   "added": "2026-12-14"
+  },
+  {
+   "id": "ss-82-38-31-205-8080",
+   "label": "\u0647\u0648\u0644\u0646\u062f\u0627 - \u0639\u0627\u062f\u064a",
+   "host": "82.38.31.205",
+   "port": 8080,
+   "username": null,
+   "password": "k1dBOmOB4oqi7Ump37a1bQ",
+   "protocol": "shadowsocks",
+   "method": "chacha20-ietf-poly1305",
+   "routes": [
+    {
+     "transport": "tcp",
+     "port": 8080,
+     "sni": null
+    }
+   ],
+   "country": "NL",
+   "asn": "Greenhost BV",
+   "upload_kbps": 494,
+   "latency_s": 2.07,
+   "check_ea_com": "200 1.474717",
+   "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt",
+   "expires": null,
+   "added": "2026-12-14"
+  },
+  {
+   "id": "ss-84-247-155-196-443",
+   "label": "\u0627\u0644\u064a\u0627\u0628\u0627\u0646 - \u0639\u0627\u062f\u064a",
+   "host": "84.247.155.196",
+   "port": 443,
+   "username": null,
+   "password": "3eOFeNssde7PYYMv",
+   "protocol": "shadowsocks",
+   "method": "aes-256-gcm",
+   "routes": [
+    {
+     "transport": "tcp",
+     "port": 443,
+     "sni": null
+    }
+   ],
+   "country": "JP",
+   "asn": "Contabo GmbH",
+   "upload_kbps": 462,
+   "latency_s": 2.22,
+   "check_ea_com": "200 2.167422",
+   "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt",
+   "expires": null,
+   "added": "2026-12-14"
+  },
+  {
+   "id": "ss-57-129-113-16-8388",
+   "label": "\u0623\u0644\u0645\u0627\u0646\u064a\u0627 - \u0639\u0627\u062f\u064a",
+   "host": "57.129.113.16",
+   "port": 8388,
+   "username": null,
+   "password": "NcAXc0UZI6yQJE1p8QmOv8",
+   "protocol": "shadowsocks",
+   "method": "chacha20-ietf-poly1305",
+   "routes": [
+    {
+     "transport": "tcp",
+     "port": 8388,
+     "sni": null
+    }
+   ],
+   "country": "DE",
+   "asn": "OVH SAS",
+   "upload_kbps": 413,
+   "latency_s": 2.48,
+   "check_ea_com": "200 2.716177",
+   "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt (2026-12-14)",
+   "expires": null,
+   "added": "2026-12-14"
   },
   {
    "id": "ss-102-37-156-224-443",
@@ -489,65 +671,137 @@
    ],
    "country": "ZA",
    "asn": "Microsoft Corporation",
-   "upload_kbps": 349,
-   "latency_s": 2.9,
-   "check_ea_com": "www.ea.com:200 2.559553 530467",
-   "check_ekb_eg": "ekb.eg:000 5.000569 0",
+   "upload_kbps": 346,
+   "latency_s": 2.96,
+   "check_ea_com": "200 4.476013",
    "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt",
    "expires": null,
-   "added": "2026-12-12"
+   "added": "2026-12-14"
   },
   {
-   "id": "ss-15-204-247-244-443",
-   "label": "\u0627\u0644\u0648\u0644\u0627\u064a\u0627\u062a \u0627\u0644\u0645\u062a\u062d\u062f\u0629 - \u0639\u0627\u062f\u064a",
-   "host": "15.204.247.244",
-   "port": 443,
+   "id": "ss-102-133-165-160-16233",
+   "label": "\u062c\u0646\u0648\u0628 \u0623\u0641\u0631\u064a\u0642\u064a\u0627 - \u0639\u0627\u062f\u064a",
+   "host": "102.133.165.160",
+   "port": 16233,
    "username": null,
-   "password": "pKEW8JPByTVTLtM",
+   "password": "Xsy8Ox4yOV3xLlpxtjzs3X",
    "protocol": "shadowsocks",
-   "method": "aes-256-gcm",
+   "method": "chacha20-ietf-poly1305",
    "routes": [
     {
      "transport": "tcp",
-     "port": 443,
+     "port": 16233,
      "sni": null
     }
    ],
-   "country": "US",
-   "asn": "OVH SAS",
-   "upload_kbps": 277,
-   "latency_s": 3.7,
-   "check_ea_com": "www.ea.com:200 1.172401 530365",
-   "check_ekb_eg": "ekb.eg:000 5.000384 0",
-   "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt",
+   "country": "ZA",
+   "asn": "Microsoft Corporation",
+   "upload_kbps": 340,
+   "latency_s": 3.01,
+   "check_ea_com": "200 2.694898",
+   "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt (2026-12-14)",
    "expires": null,
-   "added": "2026-12-12"
+   "added": "2026-12-14"
   },
   {
-   "id": "ss-79-127-184-104-19999",
-   "label": "\u0633\u0648\u064a\u0633\u0631\u0627 - \u0639\u0627\u062f\u064a",
-   "host": "79.127.184.104",
-   "port": 19999,
+   "id": "ss-82-38-31-47-8080",
+   "label": "\u0647\u0648\u0644\u0646\u062f\u0627 - \u0639\u0627\u062f\u064a",
+   "host": "82.38.31.47",
+   "port": 8080,
    "username": null,
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+   "password": "oZIoA69Q8yhcQV8ka3Pa3A",
    "protocol": "shadowsocks",
-   "method": "aes-256-gcm",
+   "method": "chacha20-ietf-poly1305",
    "routes": [
     {
      "transport": "tcp",
-     "port": 19999,
+     "port": 8080,
      "sni": null
     }
    ],
-   "country": "CH",
-   "asn": "Datacamp Limited",
-   "upload_kbps": 137,
-   "latency_s": 7.5,
-   "check_ea_com": "www.ea.com:200 3.324563 531946",
-   "check_ekb_eg": "ekb.eg:000 5.001057 0",
+   "country": "NL",
+   "asn": "Greenhost BV",
+   "upload_kbps": 260,
+   "latency_s": 3.94,
+   "check_ea_com": "200 1.544097",
    "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt",
    "expires": null,
-   "added": "2026-12-12"
+   "added": "2026-12-14"
+  },
+  {
+   "id": "ss-82-38-31-184-8080",
+   "label": "\u0647\u0648\u0644\u0646\u062f\u0627 - \u0639\u0627\u062f\u064a",
+   "host": "82.38.31.184",
+   "port": 8080,
+   "username": null,
+   "password": "k1dBOmOB4oqi7Ump37a1bQ",
+   "protocol": "shadowsocks",
+   "method": "chacha20-ietf-poly1305",
+   "routes": [
+    {
+     "transport": "tcp",
+     "port": 8080,
+     "sni": null
+    }
+   ],
+   "country": "NL",
+   "asn": "Greenhost BV",
+   "upload_kbps": 251,
+   "latency_s": 4.09,
+   "check_ea_com": "200 1.475717",
+   "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt",
+   "expires": null,
+   "added": "2026-12-14"
+  },
+  {
+   "id": "ss-82-38-31-202-8080",
+   "label": "\u0647\u0648\u0644\u0646\u062f\u0627 - \u0639\u0627\u062f\u064a",
+   "host": "82.38.31.202",
+   "port": 8080,
+   "username": null,
+   "password": "k1dBOmOB4oqi7Ump37a1bQ",
+   "protocol": "shadowsocks",
+   "method": "chacha20-ietf-poly1305",
+   "routes": [
+    {
+     "transport": "tcp",
+     "port": 8080,
+     "sni": null
+    }
+   ],
+   "country": "NL",
+   "asn": "Greenhost BV",
+   "upload_kbps": 245,
+   "latency_s": 4.18,
+   "check_ea_com": "200 1.550783",
+   "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt",
+   "expires": null,
+   "added": "2026-12-14"
+  },
+  {
+   "id": "ss-82-38-31-48-8080",
+   "label": "\u0647\u0648\u0644\u0646\u062f\u0627 - \u0639\u0627\u062f\u064a",
+   "host": "82.38.31.48",
+   "port": 8080,
+   "username": null,
+   "password": "oZIoA69Q8yhcQV8ka3Pa3A",
+   "protocol": "shadowsocks",
+   "method": "chacha20-ietf-poly1305",
+   "routes": [
+    {
+     "transport": "tcp",
+     "port": 8080,
+     "sni": null
+    }
+   ],
+   "country": "NL",
+   "asn": "Greenhost BV",
+   "upload_kbps": 243,
+   "latency_s": 4.21,
+   "check_ea_com": "200 1.524530",
+   "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt",
+   "expires": null,
+   "added": "2026-12-14"
   },
   {
    "id": "ss-51-222-12-127-445",
@@ -567,13 +821,112 @@
    ],
    "country": "CA",
    "asn": "OVH SAS",
-   "upload_kbps": 57,
-   "latency_s": 18.0,
-   "check_ea_com": "www.ea.com:200 3.628768 530365",
-   "check_ekb_eg": "ekb.eg:000 5.001043 0",
+   "upload_kbps": 212,
+   "latency_s": 4.84,
+   "check_ea_com": "200 3.530934",
    "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt",
    "expires": null,
-   "added": "2026-12-12"
+   "added": "2026-12-14"
+  },
+  {
+   "id": "ss-82-38-31-66-8080",
+   "label": "\u0647\u0648\u0644\u0646\u062f\u0627 - \u0639\u0627\u062f\u064a",
+   "host": "82.38.31.66",
+   "port": 8080,
+   "username": null,
+   "password": "oZIoA69Q8yhcQV8ka3Pa3A",
+   "protocol": "shadowsocks",
+   "method": "chacha20-ietf-poly1305",
+   "routes": [
+    {
+     "transport": "tcp",
+     "port": 8080,
+     "sni": null
+    }
+   ],
+   "country": "NL",
+   "asn": "Greenhost BV",
+   "upload_kbps": 137,
+   "latency_s": 7.49,
+   "check_ea_com": "200 1.548832",
+   "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt",
+   "expires": null,
+   "added": "2026-12-14"
+  },
+  {
+   "id": "ss-82-38-31-206-8080",
+   "label": "\u0647\u0648\u0644\u0646\u062f\u0627 - \u0639\u0627\u062f\u064a",
+   "host": "82.38.31.206",
+   "port": 8080,
+   "username": null,
+   "password": "k1dBOmOB4oqi7Ump37a1bQ",
+   "protocol": "shadowsocks",
+   "method": "chacha20-ietf-poly1305",
+   "routes": [
+    {
+     "transport": "tcp",
+     "port": 8080,
+     "sni": null
+    }
+   ],
+   "country": "NL",
+   "asn": "Greenhost BV",
+   "upload_kbps": 126,
+   "latency_s": 8.15,
+   "check_ea_com": "200 1.473959",
+   "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt",
+   "expires": null,
+   "added": "2026-12-14"
+  },
+  {
+   "id": "ss-82-38-31-49-8080",
+   "label": "\u0647\u0648\u0644\u0646\u062f\u0627 - \u0639\u0627\u062f\u064a",
+   "host": "82.38.31.49",
+   "port": 8080,
+   "username": null,
+   "password": "oZIoA69Q8yhcQV8ka3Pa3A",
+   "protocol": "shadowsocks",
+   "method": "chacha20-ietf-poly1305",
+   "routes": [
+    {
+     "transport": "tcp",
+     "port": 8080,
+     "sni": null
+    }
+   ],
+   "country": "NL",
+   "asn": "Greenhost BV",
+   "upload_kbps": 92,
+   "latency_s": 11.1,
+   "check_ea_com": "200 1.491395",
+   "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt",
+   "expires": null,
+   "added": "2026-12-14"
+  },
+  {
+   "id": "ss-168-138-205-100-53758",
+   "label": "\u0627\u0644\u064a\u0627\u0628\u0627\u0646 - \u0639\u0627\u062f\u064a",
+   "host": "168.138.205.100",
+   "port": 53758,
+   "username": null,
+   "password": "Bwlqh7GcFB",
+   "protocol": "shadowsocks",
+   "method": "aes-128-gcm",
+   "routes": [
+    {
+     "transport": "tcp",
+     "port": 53758,
+     "sni": null
+    }
+   ],
+   "country": "JP",
+   "asn": "Oracle Corporation",
+   "upload_kbps": 57,
+   "latency_s": 18.0,
+   "check_ea_com": "200 4.815350",
+   "source": "github.com/mahdibland/ShadowsocksAggregator Eternity.txt (2026-12-14)",
+   "expires": null,
+   "added": "2026-12-14"
   }
  ]
 }
